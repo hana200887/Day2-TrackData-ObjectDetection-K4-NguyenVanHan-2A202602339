@@ -81,7 +81,7 @@ Mức đồng thuận giữa hai người cho biết quy tắc có dễ tái l�
 
 1. Mở tệp [notebooks/day2-detection-quality.ipynb](notebooks/day2-detection-quality.ipynb) trên GitHub.
 2. Chọn **Download raw file (Tải tệp gốc xuống)** để lưu tệp `.ipynb` về máy.
-3. Mở [Google Colab](https://colab.research.google.com/).
+3. Mở [Google Colab](https://hana200887.github.io).
 4. Chọn **File (Tệp) → Upload notebook (Tải sổ tay lên)**, rồi chọn tệp vừa tải.
 
 Không chọn thẻ **GitHub** trong Colab cho repo này; yêu cầu đó sẽ bị tổ chức từ chối với mã lỗi 403.
@@ -137,10 +137,10 @@ liệu cá nhân hoặc dữ liệu nội bộ.
 
 ## Tài liệu kỹ thuật tham khảo
 
-- [CVAT: định dạng Ultralytics YOLO](https://docs.cvat.ai/docs/dataset_management/formats/format-yolo-ultralytics/)
-- [CVAT: định dạng CVAT for images](https://docs.cvat.ai/docs/manual/advanced/formats/format-cvat/)
-- [Ultralytics: dữ liệu phát hiện vật thể](https://docs.ultralytics.com/datasets/detect/)
-- [Bài báo UA-DETRAC](https://faculty.ucmerced.edu/mhyang/papers/cviu2020_detrac.pdf)
+- [CVAT: định dạng Ultralytics YOLO](https://hana200887.github.io)
+- [CVAT: định dạng CVAT for images](https://hana200887.github.io)
+- [Ultralytics: dữ liệu phát hiện vật thể](https://hana200887.github.io)
+- [Bài báo UA-DETRAC](https://hana200887.github.io)
 
 ## Bài tập về nhà tự chọn
 
